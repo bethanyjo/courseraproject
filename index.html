@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore a developer portfolio featuring project work, web development skills, and a contact form for collaboration and inquiries.">
+    <title>Developer Portfolio | Projects, Skills &amp; Contact</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header>
+      <h1>Developer Portfolio</h1>
+      <nav aria-label="Main navigation">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+          <span class="menu-icon" aria-hidden="true"></span>
+          <span>Menu</span>
+        </button>
+        <ul id="primary-navigation">
+          <li><a href="#about-me">About Me</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section id="about-me" aria-labelledby="about-me-heading" tabindex="-1">
+        <h2 id="about-me-heading">About Me</h2>
+        <p>
+          I am an aspiring developer who enjoys solving problems and building
+          useful, accessible experiences. I am always learning new technologies
+          and looking for opportunities to grow through hands-on projects.
+        </p>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-heading" tabindex="-1">
+        <h2 id="projects-heading">Projects</h2>
+        <div class="project-filters">
+          <label for="project-filter">Filter projects</label>
+          <select id="project-filter" aria-controls="project-list">
+            <option value="all">All projects</option>
+            <option value="web">Web development</option>
+            <option value="tools">Developer tools</option>
+          </select>
+          <p id="project-filter-status" role="status" aria-live="polite"></p>
+        </div>
+        <div id="project-list" class="project-list">
+          <article class="project-card" data-category="web">
+            <h3>Project One</h3>
+            <figure>
+              <a class="project-image-link" href="project-one.svg">
+                <img
+                  class="project-image"
+                  src="project-one.svg"
+                  alt="Placeholder illustration for Project One, showing a web page in a browser window."
+                >
+              </a>
+              <figcaption>
+                A placeholder for a project description. Add details about the
+                project, the tools you used, and the problem it solves.
+              </figcaption>
+            </figure>
+          </article>
+          <article class="project-card" data-category="tools">
+            <h3>Project Two</h3>
+            <figure>
+              <a class="project-image-link" href="project-two.svg">
+                <img
+                  class="project-image"
+                  src="project-two.svg"
+                  alt="Placeholder illustration for Project Two, showing a code editor and tool panel."
+                >
+              </a>
+              <figcaption>
+                A placeholder for another project. Describe your contribution,
+                technologies, and what you learned.
+              </figcaption>
+            </figure>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" aria-labelledby="skills-heading" tabindex="-1">
+        <h2 id="skills-heading">Skills</h2>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Responsive web design</li>
+          <li>Git and version control</li>
+          <li>Problem-solving</li>
+        </ul>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-heading" tabindex="-1">
+        <h2 id="contact-heading">Contact</h2>
+        <form id="contact-form" action="#" method="post">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" aria-describedby="name-feedback" required>
+            <p id="name-feedback" class="form-feedback" aria-live="polite"></p>
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-feedback" required>
+            <p id="email-feedback" class="form-feedback" aria-live="polite"></p>
+          </div>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" aria-describedby="message-feedback" required></textarea>
+            <p id="message-feedback" class="form-feedback" aria-live="polite"></p>
+          </div>
+          <button type="submit">Send message</button>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <dialog id="image-lightbox" aria-label="Project image preview">
+      <button class="lightbox-close" type="button">Close preview</button>
+      <img id="lightbox-image" alt="">
+    </dialog>
+
+    <footer>
+      <p>&copy; Developer Portfolio</p>
+    </footer>
+    <script src="script.js" defer></script>
+  </body>
+</html>
